@@ -1,0 +1,6 @@
+{
+  "name": "ShambaBooks AI",
+  "description": "Bilingual English & Kiswahili farm accounting and KRA eTIMS assistant that protects smallholder farmer profits in Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
